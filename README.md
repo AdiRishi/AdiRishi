@@ -16,7 +16,7 @@
 
 - **[dotagents](https://github.com/AdiRishi/dotagents)** — How I like software built, written down for my agents. Steal whatever's useful.
 - **[Moss](https://github.com/AdiRishi/moss-meditation)** — A quiet meditation companion for building a regular practice through gentle timers, subtle reminders, and encouraging progress.
-- **[turborepo-remote-cache-cloudflare](https://github.com/AdiRishi/turborepo-remote-cache-cloudflare)** — Turborepo remote cache server purpose-built for Cloudflare Workers. R2 or KV storage, global deployment, generous free tier.
+- **[Turborepo Remote Cache](https://turborepo-remote-cache.dev)** ([GitHub](https://github.com/AdiRishi/turborepo-remote-cache)) — Self-hosted Turborepo remote cache with a built-in dashboard. One-click deploy to Cloudflare Workers and R2, or run on Node.js, Bun, Deno, Vercel, Netlify, or AWS Lambda with S3.
 - **[cachified-adapter-cloudflare-kv](https://github.com/AdiRishi/cachified-adapter-cloudflare-kv)** — The official Cloudflare KV adapter for [@epic-web/cachified](https://github.com/epicweb-dev/cachified).
 - **[RenderMD](https://github.com/AdiRishi/render-md)** — A real-time markdown editor with live preview, LaTeX math, and syntax highlighting. Built with TanStack Start, deployed on Cloudflare.
 - **[promptrc](https://github.com/AdiRishi/promptrc)** — A keyboard-first, local-first prompt library with a terminal TUI aesthetic. Store, search, and reuse your AI prompts.
