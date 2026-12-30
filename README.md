@@ -14,6 +14,7 @@
 
 ## Projects
 
+- **[Pakshi](https://github.com/AdiRishi/pakshi)** — A TypeScript framework for websites your coding agent builds and your team runs. Built-in content management, authentication, payments, commerce and a customisable admin app. Self-hosted on Cloudflare Workers.
 - **[dotagents](https://github.com/AdiRishi/dotagents)** — How I like software built, written down for my agents. Steal whatever's useful.
 - **[Moss](https://github.com/AdiRishi/moss-meditation)** — A quiet meditation companion for building a regular practice through gentle timers, subtle reminders, and encouraging progress.
 - **[Turborepo Remote Cache](https://turborepo-remote-cache.dev)** ([GitHub](https://github.com/AdiRishi/turborepo-remote-cache)) — Self-hosted Turborepo remote cache with a built-in dashboard. One-click deploy to Cloudflare Workers and R2, or run on Node.js, Bun, Deno, Vercel, Netlify, or AWS Lambda with S3.
